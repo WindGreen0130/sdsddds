@@ -1,0 +1,5 @@
+.vibe32-bridge-*.pid
+.env
+.env.*
+*.log
+build/
